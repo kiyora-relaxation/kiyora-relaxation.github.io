@@ -62,14 +62,14 @@ if (availabilityCalendarLink) {
     <p>空き状況は、LINE公式アカウントとInstagramで配信しています。</p>
     <div>
       <a class="text-link light" href="https://lin.ee/B4hcPD2" target="_blank" rel="noopener">LINEで空き状況を見る →</a>
-      <a class="text-link light" href="https://www.instagram.com/kiyora.relaxation.higashiomi/" target="_blank" rel="noopener">Instagramで空き状況を見る →</a>
+      <a class="text-link light" href="https://www.instagram.com/kiyora.relax.omihachiman/" target="_blank" rel="noopener">Instagramで空き状況を見る →</a>
     </div>`;
   availabilityCalendarLink.replaceWith(availability);
 }
 
 const instagramGuide = document.querySelector('.instagram-link');
 if (instagramGuide) {
-  instagramGuide.innerHTML = `空き状況やサロンの日々は、Instagramでも配信しています。<br><a href="https://www.instagram.com/kiyora.relaxation.higashiomi/" target="_blank" rel="noopener">Instagramを見る ↗</a>`;
+  instagramGuide.innerHTML = `空き状況やサロンの日々は、Instagramでも配信しています。<br><a href="https://www.instagram.com/kiyora.relax.omihachiman/" target="_blank" rel="noopener">Instagramを見る ↗</a>`;
 }
 
 // ── セラピスト写真の背景 ──
